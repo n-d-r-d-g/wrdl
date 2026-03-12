@@ -1,3 +1,5 @@
 root: main
 branches:
 - name: first-branch
+  children:
+  - name: second-branch
